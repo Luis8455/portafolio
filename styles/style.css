@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{/* Creando variabkes*/
+    --color-primario:#205781;
+    --color-secundario:#4F959D;
+    --color-terciario:#98D2C0;
+    --color-hover: #272727;
+
+    --fuente-montserrat: 'Montserrat', sans-serif;
+    --fuente-Krona: 'Krona One', sans-serif;
+}
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    box-sizing: border-box;
+    /* height: 100vh; */
+}
+
+
+
+.header{
+    padding: 2% 0% 0% 15%;
+}
+
+
+.header__menu{
+    display: flex;
+    gap: 80px;
+}
+
+.header__menu_link{
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem; /*= a 24px  */
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+.header__menu_link:hover{
+    color: #007bff;
+}
+
+
+
+
+
+.presentacion{
+    padding: 5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+    
+    /* margin: 10% 12%; Agrega margen para centrar los cuadrados en la pantalla*/
+}
+
+.presentacion__contenido{
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+    
+    gap: 40px;
+}
+
+.presentacion__contenido__titulo{
+    font-size: 2.25rem;
+    font-family: var(--fuente-Krona);
+}
+
+.titulo-destaque{
+    color: var(--color-terciario);
+}
+
+
+.presentacion__contenido__texto{
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat)
+}
+
+
+.presentacion__contenido__lista__ordenada{
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat)
+}
+
+.presentacion__contenido__lista__desordenada{
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat)
+}
+
+.lista-destaque{
+    color: var(--color-terciario);
+}
+
+
+.presentacion__enlaces{
+    display: flex; /* coloca cuadros uno al lado del otro*/
+    justify-content: space-between;
+    flex-direction: column; /* para volver el menu vertical*/
+    align-items: center; /* para centrar el menu vertical*/
+    gap: 32px; /* para espacio iguales entre cada cuadro menu vertical*/
+}
+
+.presentacion__enlaces__subtitulos{
+    font-family: var(--fuente-Krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.presentacion__enlaces__link{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px; /*para darle curvas a los botones*/
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-secundario);
+    border: 2px solid var(--color-terciario); /*para darle color a las curvas de los botones*/
+    display: flex; /*para alinear los iconos*/
+    justify-content: center; /*para centrar los iconos*/
+    gap: 16px; /*para separar los iconos de las letras*/
+}
+
+.presentacion__enlaces__link:hover{ /*Se pone :hover despues de donde queremos el efecto
+    y despues el color para el efecto*/
+    cursor: pointer;  /* cambio de cursor a mano*/
+    border: 2px solid #0000FF; /* cambio de color del borde*/
+    background-color: var(--color-hover); /* cambio de Color doble */
+}
+
+/*responsive*/
+.presentacion__imagen{
+    width: 50%;
+}
+
+
+.footer{
+    background-color: var(--color-terciario);
+    padding: 1.5rem;
+    color: var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+/*Media Queries y contenido en columna inverso y paddin del 5%, se agrega paddong de 10% para todos lados,
+en header menu center para centrar, text-align para justificar el texto*/
+@media (max-width: 1200px){
+
+    .header{
+        padding: 5%;
+    }
+
+    .header__menu{
+        justify-content: center;
+    }
+
+    .presentacion{
+        flex-direction: column-reverse;
+        text-align: justify;
+        padding: 5%;
+    }
+
+    .presentacion__contenido{
+        width: auto;
+        text-align: justify;
+    }
+}
+    
